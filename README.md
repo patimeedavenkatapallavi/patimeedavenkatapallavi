@@ -2,21 +2,33 @@
 
 🎓 BSc Data Science Student  
 💻 Beginner Programmer  
+🚀 Passionate about AI & Development
 
-## 🚀 Skills
-- C Programming
+---
+
+## 🛠 Skills
 - Python
-- HTML
-- CSS
+- C Programming
+- HTML & CSS
+- Problem Solving
 
-## 📚 Currently Learning
+---
+
+## 📂 Projects
+✅ Rule-Based Chatbot  
+✅ Tic-Tac-Toe AI  
+✅ Recommendation System  
+✅ Face Detection using OpenCV
+
+---
+
+## 🌱 Currently Learning
 - Data Science
-- Open Source Contributions
+- Machine Learning
+- Open Source Contribution
 
-## 🔥 Projects
-- Rule Based Chatbot
-- Tic Tac Toe AI
-- Recommendation System
+---
 
 ## 📫 Connect With Me
-- LinkedIn: Add your LinkedIn URL here
+LinkedIn: (paste your linkedin link)
+GitHub: https://github.com/patimeedavenkatapallavi
